@@ -1,1 +1,3 @@
-Welcome to the Powershell-Script-for-XML-File-Update-the-Tag-value wiki!
+Welcome to the Powershell-Script-for-XML-File-Update-the-Tag-value.
+
+We can update the XML file using Powershell Script. I added Some script of Powershell. It will help You how you can automate any XML File In just a few minutes. I run this script to automate a Very Large XML file Of Line 1.5 lac. It will also help You. I have added two ways, both are tested script. I also added a script that will undo the changes done by this script. All the Best...
